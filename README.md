@@ -1,6 +1,6 @@
-# Vakit ve Kıble: özel günler listesi
+# Vakit Pınarı: özel günler listesi
 
-Vakit ve Kıble uygulaması kandilleri ve dinî bayramları `ozel-gunler.json` dosyasından okur. Dosya değişince uygulamalar yeni listeyi en geç bir hafta içinde kendiliğinden alır.
+Vakit Pınarı uygulaması kandilleri ve dinî bayramları `ozel-gunler.json` dosyasından okur. Dosya değişince uygulamalar yeni listeyi en geç bir hafta içinde kendiliğinden alır.
 
 Tarihlerin kaynağı: Diyanet İşleri Başkanlığı, [vakithesaplama.diyanet.gov.tr](https://vakithesaplama.diyanet.gov.tr).
 
